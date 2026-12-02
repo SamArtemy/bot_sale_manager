@@ -19,7 +19,7 @@
   "dependencies": {
     "dotenv": "^17.2.1",
     "googleapis": "^189.0.0",
-    "grammy": "^1.37.0"
+    "grammy": "^1.48.0"
   },
   "devDependencies": {
     "@types/node": "^24.1.0",
